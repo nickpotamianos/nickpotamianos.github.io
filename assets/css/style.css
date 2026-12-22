@@ -321,7 +321,7 @@ main {
   transition: var(--transition-2);
 }
 
-.sidebar.active { max-height: 405px; }
+.sidebar.active { max-height: 480px; }
 
 .sidebar-info {
   position: relative;
@@ -823,6 +823,13 @@ main {
   box-shadow: 0 0 0 4px var(--jet);
 }
 
+.text-link {
+  display: inline;
+  color: var(--orange-yellow-crayola);
+}
+
+.text-link:hover { text-decoration: underline; }
+
 .timeline-text {
   color: var(--light-gray);
   font-weight: var(--fw-300);
@@ -840,6 +847,8 @@ main {
 
 
 .skills-item:not(:last-child) { margin-bottom: 15px; }
+
+.skill { margin-bottom: 30px; }
 
 .skill .title-wrapper {
   display: flex;
@@ -1333,7 +1342,7 @@ textarea.form-input::-webkit-resizer { display: none; }
     margin-bottom: 30px;
   }
 
-  .sidebar.active { max-height: 584px; }
+  .sidebar.active { max-height: 680px; }
 
   .sidebar-info { gap: 25px; }
 
